@@ -1,1 +1,3 @@
-Upload the contents of this folder to the repository root. Existing zinc notebook is retained; confirm permission before public distribution. New modules are educational, with illustrative inputs, not live data.
+# Metals Learning Hub
+
+Static GitHub Pages website. Upload all contents to repository root, including assets. Educational material; confirm rights to third-party research before public distribution.
