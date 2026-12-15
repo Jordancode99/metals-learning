@@ -1,0 +1,1 @@
+Upload the contents of this folder to the repository root. Existing zinc notebook is retained; confirm permission before public distribution. New modules are educational, with illustrative inputs, not live data.
